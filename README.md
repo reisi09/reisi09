@@ -150,7 +150,7 @@
 | Program |
 | --- |
 | **Korea Olympiad in Artificial Intelligence (KOAI) Summer School** — 🎓 Completed (2026) |
-| **Data Creator Camp (DCC)** — 🎓 Training Program Completed (2026) |
+| **2026 Data+AI Creator Camp** *(MSIT · NIA – High School Division)* — 🎓 Training Program Completed |
 
 ---
 
