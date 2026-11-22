@@ -159,7 +159,7 @@
 <p align="center">
   <a href="https://solved.ac/profile/reisi09">
     <img
-      src="http://mazassumnida.wtf/api/v2/generate_badge?boj=iloveunity"
+      src="http://mazassumnida.wtf/api/v2/generate_badge?boj=reisi09"
       alt="Solved.ac Profile"
     />
   </a>
