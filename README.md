@@ -138,6 +138,7 @@
 | **7th Youth IT Competition** *(C Language Division – High School Category)* — 🥇 Gold Prize (2026) |
 | **7th Youth IT Competition** *(AI Division – Youth Category)* — 🥈 Silver Prize (2026) |
 | **6th Youth IT Competition** *(C Language Division - High School Category)* — 🥈 Silver Prize (2026) |
+| **2026 Data+AI Creator Camp** *(MSIT · NIA – High School Division)* — 📜 Encouragement Award |
 | **2026 Engineering Industry Competition** *(High School Division – Design Idea Category)* — 📜 Encouragement Award |
 | **2025 Winter Youth IT Conference** *(Track 1)* — 🥉 Bronze Prize |
 | **3rd Youth IT Competition** *(Algorithm Division – Middle School Category)* — 🥉 Bronze Prize (2023) |
