@@ -177,7 +177,7 @@
       alt="Gmail"
     />
   </a>
-  <a href="https://github.com/gameplayev">
+  <a href="https://github.com/reisi09">
     <img
       src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"
       alt="GitHub"
